@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UDF Dönüştürücü Gizlilik Politikası</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: single reading column, legal-document hierarchy */
+:root{--bg:#f6f7f9;--paper:#ffffff;--fg:#1c2330;--muted:#5a6475;--line:#dfe3ea;--navy:#0f2747;--gold:#9c7a12;
+--display:"Source Serif 4",Georgia,serif;--body:Inter,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e131b;--paper:#151c27;--fg:#e4e8ef;--muted:#9aa4b5;--line:#283244;--navy:#a9c1e8;--gold:#d8b54a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e131b;--paper:#151c27;--fg:#e4e8ef;--muted:#9aa4b5;--line:#283244;--navy:#a9c1e8;--gold:#d8b54a;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 48px}
+main{max-width:46rem;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(20px,5vw,48px)}
+h1{font:600 clamp(1.6rem,4vw,2.1rem)/1.2 var(--display);color:var(--navy);margin:0 0 .3rem;text-wrap:balance}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 1.5rem;border-bottom:2px solid var(--gold);padding-bottom:1rem}
+h2{font:600 1.2rem/1.3 var(--display);color:var(--navy);margin:2rem 0 .5rem}
+ul{padding-left:1.2rem;margin:.4rem 0}li{margin:.25rem 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--bg)}a{color:var(--navy)}code{font-size:.9em}
+.contact{font-weight:600;user-select:all}
+</style>
+</head>
+<body>
+<main>
+<h1>UDF Dönüştürücü Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 29 Kasım 2026 · Geliştirici: Oğuz Alp Kaplan</p>
+
+<p>UDF Dönüştürücü ("uygulama"), UYAP Doküman Editörü biçimindeki (.udf) belgeleri PDF ve Word (DOCX) biçimine, Word ve PDF belgelerini UDF biçimine dönüştüren bağımsız bir araçtır. Uygulamayı Oğuz Alp Kaplan geliştirmektedir. Uygulama UYAP, T.C. Adalet Bakanlığı veya herhangi bir kamu kurumuyla bağlantılı değildir.</p>
+
+<h2>1. Belgeleriniz cihazınızdan çıkmaz</h2>
+<ul>
+<li>Seçtiğiniz dosyalar yalnızca telefonunuzda işlenir. Hiçbir sunucuya yüklenmez, geliştiriciye gönderilmez ve analiz sistemlerine aktarılmaz.</li>
+<li>Dönüştürme cihazda yapılır. İnternet bağlantısı olmadan da art arda 3 dönüşüm yapabilirsiniz; sonrasında devam etmek için internete bağlanmanız istenir (bağlantı yalnızca reklamlar içindir, belgeniz yine gönderilmez). Taranmış PDF'lerdeki metin tanıma (OCR) da cihazda yapılır.</li>
+<li>Uygulama <strong>depolama izni istemez</strong>. Dosyalara yalnızca Android dosya seçicisinde sizin seçtiğiniz kadarıyla erişir.</li>
+<li><strong>Orijinal dosyanız hiçbir zaman değiştirilmez.</strong> Uygulama önce dosyanın geçici bir kopyasını alır ve işlem bitince bu kopyayı siler.</li>
+<li>Dönüştürülen dosyalar uygulamanın özel klasöründe tutulur. Siz kaydetmedikçe ya da paylaşmadıkça başka bir yere gitmez. Bulut yedeğine ve cihazdan cihaza aktarıma dahil edilmez.</li>
+<li>Hepsini Ayarlar &gt; "Dönüştürülen tüm dosyaları sil" ile ya da uygulamayı kaldırarak silebilirsiniz. Kendi kaydettiğiniz veya paylaştığınız kopyalar bu işlemden etkilenmez.</li>
+<li>Hata mesajları ve teknik kayıtlar belge metni, dosya adı veya kişisel bilgi içermez. Uygulamada ayrı bir analiz ya da çökme raporlama aracı yoktur.</li>
+</ul>
+
+<h2>2. Cihazda tutulan uygulama verileri</h2>
+<p>Aşağıdaki veriler yalnızca cihazınızda, uygulamanın özel alanında tutulur ve geliştiriciye gönderilmez:</p>
+<ul>
+<li><strong>Dönüşüm geçmişi:</strong> dosya adı, dönüşüm türü, sayfa sayısı ve tarih; en çok 50 kayıt.</li>
+<li><strong>Reklamsız kullanım bilgisi:</strong> izlenen ödüllü reklam sayısı ve kalan reklamsız süre.</li>
+</ul>
+
+<h2>3. Reklamlar (Google AdMob)</h2>
+<p>Uygulama ücretsizdir ve Google AdMob reklamları gösterir. AdMob ve Google, reklam sunmak, ölçmek ve dolandırıcılığı önlemek amacıyla reklam kimliğini, IP adresini (buradan yaklaşık konum çıkarılabilir), cihaz ve uygulama bilgilerini ve reklam etkileşimlerini işleyebilir. Bu işleme Google'ın politikalarına tabidir: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a> ve <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<p><strong>Belgeler reklam sistemine gitmez.</strong> Belge içerikleriniz, dosya adlarınız ve dönüşüm geçmişiniz reklam sistemine hiçbir şekilde iletilmez. Reklam istekleri belgelerle ilgili hiçbir anahtar kelime ya da içerik bilgisi taşımaz.</p>
+<ul>
+<li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan Google'ın izin yönetimi aracıyla onay istenir. Tercihlerinizi Ayarlar &gt; "Reklam gizlilik tercihleri" bölümünden değiştirebilirsiniz.</li>
+<li>Reklam kimliğinizi Android ayarlarından (Gizlilik &gt; Reklamlar) sıfırlayabilir veya silebilirsiniz.</li>
+<li>İsteğe bağlı olarak 4 ödüllü reklamın tamamını izleyerek 12 saat reklamsız kullanabilirsiniz. Dönüşüm sırasında reklam gösterilmez.</li>
+</ul>
+
+<h2>4. İzinler</h2>
+<div class="tbl"><table>
+<tr><th>İzin</th><th>Neden</th></tr>
+<tr><td>İnternet, ağ durumu</td><td>Yalnızca reklamların ve reklam onay formunun yüklenmesi. Dönüştürme için gerekmez.</td></tr>
+<tr><td>Reklam kimliği (<code>AD_ID</code>)</td><td>Google AdMob reklamları</td></tr>
+</table></div>
+<p>Depolama, kamera, konum, kişiler veya mikrofon izni <strong>istenmez</strong>.</p>
+
+<h2>5. E-imzalı belgeler</h2>
+<p>E-imzalı bir UDF dönüştürüldüğünde, dönüştürülen dosyada e-imza geçerliliği korunmaz. Uygulama bu konuda sizi açıkça uyarır. Orijinal imzalı dosyanız değiştirilmez; resmî işlemler için onu kullanmalısınız. Uygulama imza doğrulama veya yeniden imzalama yapmaz.</p>
+
+<h2>6. Çocuklar</h2>
+<p>Uygulama 18 yaşından küçüklere yönelik değildir. Bilerek çocuklardan veri toplamaz.</p>
+
+<h2>7. Haklarınız</h2>
+<p>Geliştirici, belgelerinizi veya kişisel verilerinizi kendi sunucularında işlemez. 6698 sayılı KVKK ve GDPR kapsamındaki haklarınızı reklamla ilgili veriler için doğrudan Google'a karşı kullanabilirsiniz: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<h2>8. Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse güncel metin bu adreste yayımlanır ve yürürlük tarihi güncellenir.</p>
+<p>İletişim: <span class="contact">minicoreapps@gmail.com</span></p>
+</main>
+</body>
+</html>
